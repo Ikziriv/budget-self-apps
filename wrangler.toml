@@ -1,0 +1,9 @@
+name = "buget-self-app"
+pages_build_output_dir = "dist"
+compatibility_date = "2025-07-18"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "budget-self-db"
+database_id = "165cb37b-acca-4929-9acf-ef9ea0225fb3"
+migrations_dir = "migrations"

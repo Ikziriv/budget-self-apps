@@ -1,0 +1,16 @@
+{
+  "short_name": "FinVault",
+  "name": "FinVault // Intelligent Personal Finance Engine",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#050507",
+  "theme_color": "#0A0A0C",
+  "display": "standalone",
+  "orientation": "portrait"
+}

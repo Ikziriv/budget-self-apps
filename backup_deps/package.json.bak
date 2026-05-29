@@ -1,0 +1,22 @@
+{
+  "name": "buget-self-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "pages:dev": "wrangler pages dev dist --d1 DB",
+    "d1:init": "wrangler d1 migrations apply budget-db --local"
+  },
+  "dependencies": {
+    "lucide-vue-next": "^0.300.0",
+    "pinia": "^2.1.7",
+    "vue": "^3.3.11"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.5.2",
+    "vite": "^5.0.10",
+    "wrangler": "^4.94.0"
+  }
+}
